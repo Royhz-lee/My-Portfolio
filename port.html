@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>My Portfolio</h1>
+        <p>Welcome to my personal website</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+<style>
+    body{
+    font-family: Arial, sans-serif;
+}
+
+.menu{
+    list-style: none;
+    background: #da1111;
+    padding: 0;
+    margin: 0;
+}
+
+.menu > li{
+    display: inline-block;
+    position: relative;
+}
+
+.menu li a{
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    display: block;
+}
+
+.menu li a:hover{
+    background: #0080ff;
+}
+
+/* First dropdown */
+.submenu{
+    display: none;
+    position: absolute;
+    background: #bd8686;
+    list-style: none;
+    padding: 0;
+    min-width: 180px;
+}
+
+.menu li:hover > .submenu{
+    display: block;
+}
+
+/* Second dropdown */
+.submenu2{
+    display: none;
+    position: absolute;
+    left: 180px;
+    top: 0;
+    background: #d73f3f;
+    list-style: none;
+    padding: 0;
+    min-width: 220px;
+}
+
+.submenu li:hover > .submenu2{
+    display: block;
+},
+</style>
+<nav>
+    <ul class="menu">
+        <li><a href="#">Home</a></li>
+
+        <li>
+            <a href="#">About</a>
+            <ul class="submenu">
+                <li><a href="#">Mission</a></li>
+                <li><a href="#">Vision</a></li>
+                <li><a href="#">Core Values</a></li>
+            </ul>
+        </li>
+
+        <li>
+            <a href="#">Services</a>
+            <ul class="submenu">
+                <li>
+                    <a href="#">Marketing</a>
+                    <ul class="submenu2">
+                        <li><a href="#">Social Media Marketing</a></li>
+                        <li><a href="#">Email Marketing</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="#">Mobile Application</a></li>
+                <li><a href="#">Data Analysis</a></li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+<nav>
+    
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a passionate web design student who wants to become
+            a professional software developer and web designer.
+            My career goal is to create modern websites and applications
+            that help people and businesses.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Web Design</li>
+            <li>Problem Solving</li>
+        </ul>
+    </section>
+
+    <!-- Image Gallery -->
+    <section id="gallery">
+        <h2>My Images</h2>
+
+        <div class="images">
+            <img src="foler/ps.jpeg" alt="Image 1">
+            <img src="foler/wr.jpeg" alt="Image 2">
+            <img src="foler/tr.jpeg" alt="Image 3">
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <p>© 2026 My Portfolio Website</p>
+    </footer>
+
+</body>
+</html>
